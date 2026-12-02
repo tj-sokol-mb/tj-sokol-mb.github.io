@@ -1,0 +1,3 @@
+# Testovací verze – vyhledávače zatím neindexují. Při ostrém startu se změní.
+User-agent: *
+Disallow: /
